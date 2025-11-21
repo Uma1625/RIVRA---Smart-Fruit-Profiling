@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Fruit Analysis - Choose Your Analysis</title>
+    <link rel="stylesheet" href="index2.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <!--<a href="index.html" class="nav-logo">
+                <i class="fas fa-lemon"></i>
+                <span>Smart Fruit</span>
+            </a>-->
+            <a href="index.html" class="back-btn">
+                <i class="fas fa-arrow-left"></i>
+                <span>Back</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1>Choose Your <span class="highlight">Analysis</span></h1>
+            <p class="hero-subtitle">Select the type of fruit analysis you want to perform. Upload an image or use live detection for real-time results.</p>
+        </div>
+    </section>
+
+    <!-- Analysis Cards Section -->
+    <section class="cards-section">
+        <div class="container">
+            <!-- Nutrition Detection Card -->
+            <div class="analysis-card card-left">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?w=800&q=80" alt="Nutritional Analysis">
+                    <div class="image-overlay"></div>
+                </div>
+                <div class="card-content">
+                    <div class="card-icon">
+                        <i class="fas fa-chart-pie"></i>
+                    </div>
+                    <h2>Nutrition Detection</h2>
+                    <h3>Advanced Nutritional Analysis</h3>
+                    <p>Analyze detailed nutritional composition of fruits including calories, vitamins, minerals, and macronutrients. Get comprehensive dietary insights for your health and wellness journey.</p>
+                    <div class="card-buttons">
+                        <a style="text-decoration:none" href="page3.html" class="btn btn-primary">
+                            <i class="fas fa-upload"></i>
+                            Upload Image
+                        </a>
+                        <button class="btn btn-secondary" onclick="liveDetection('nutrition')">
+                            <i class="fas fa-video"></i>
+                            Live Detection
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ripeness Detection Card -->
+            <div class="analysis-card card-right">
+                <div class="card-content">
+                    <div class="card-icon">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <h2>Ripeness Detection</h2>
+                    <h3>Quality & Ripeness Classification</h3>
+                    <p>Instantly detect ripeness levels and fruit quality status. Our AI model identifies fresh, ripe, overripe, and spoiled conditions to help you choose the best fruits every time.</p>
+                    <div class="card-buttons">
+                        <a style="text-decoration:none" href="page4.html" class="btn btn-primary">
+                            <i class="fas fa-upload"></i>
+                            Upload Image
+                        </a>
+                        <button class="btn btn-secondary" onclick="liveDetection('ripeness')">
+                            <i class="fas fa-video"></i>
+                            Live Detection
+                        </button>
+                    </div>
+                </div>
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1619566636858-adf3ef46400b?w=800&q=80" alt="Ripeness Detection">
+                    <div class="image-overlay"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-item">
+                    <i class="fas fa-bolt"></i>
+                    <h4>Real-Time Analysis</h4>
+                    <p>Get instant results with our advanced AI technology</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <h4>Accurate Results</h4>
+                    <p>99% accuracy in fruit classification and analysis</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h4>Easy to Use</h4>
+                    <p>Simple interface for seamless user experience</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="index2.js"></script>
+</body>
+</html>

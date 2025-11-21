@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Fruit Analysis - Choose Your Analysis</title>
+    <link rel="stylesheet" href="page3.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+	
+	<style>
+		.container {
+            display: grid;
+            grid-template-columns: 1fr 2fr; /* Adjust columns here: e.g., 1fr 2fr, 40% 60%, 400px 1fr */
+            gap: 20px;
+            padding: 30px;
+            max-width: 1400px;
+            margin: 0 auto;
+            min-height: calc(100vh - 70px);
+        }
+
+        /* Example column variations you can use:
+           Equal columns: grid-template-columns: 1fr 1fr;
+           Left smaller: grid-template-columns: 1fr 2fr;
+           Left larger: grid-template-columns: 2fr 1fr;
+           Percentage: grid-template-columns: 30% 70%;
+           Fixed left: grid-template-columns: 400px 1fr;
+           Three columns: grid-template-columns: 1fr 1fr 1fr;
+        */
+	</style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <!--<a href="index.html" class="nav-logo">
+                <i class="fas fa-lemon"></i>
+                <span>Smart Fruit</span>
+            </a>-->
+            <a href="page2html.html" class="back-btn">
+                <i class="fas fa-arrow-left"></i>
+                <span>Back</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1>Ripeness <span class="highlight">Check</span></h1>
+            <!--<p class="hero-subtitle">Select the type of fruit analysis you want to perform. Upload an image or use live detection for real-time results.</p>-->
+        </div>
+    </section>
+
+    <!-- Container Section -->
+	<section class="container">
+		<div class="left-section">
+			<h2>See how ready your fruit really is</h2>
+			<p>Just snap, upload, and see whether your fruit is unripe, ripe, or overripe. No guesswork, no confusion—just clear ripeness clarity based on image cues.</p>
+			<!--<p>This is a simple demonstration of how content can be dynamically loaded into a results container.</p>
+			<button class="action-button" onclick="showResults()">
+				<svg fill="currentColor" viewBox="0 0 20 20">
+					<path d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z"/>
+				</svg>
+				Generate Results
+			</button>-->
+			<button class="btn btn-primary" onclick="uploadImage('nutrition')">
+				<i class="fas fa-upload"></i>
+				Upload Image
+			</button>
+		</div>
+
+		<div class="right-section">
+			<div class="results-area" id="resultsPlaceholder">
+				Click the button on the left to see results here...
+			</div>
+			<div class="result-content" id="resultContent">
+				<h3 style="color: #2c3e50; margin-bottom: 15px;">Results Generated</h3>
+				<div class="result-item">
+					<strong>Result 1:</strong> Sample data has been processed successfully.
+				</div>
+				<div class="result-item">
+					<strong>Result 2:</strong> Analysis completed with positive outcome.
+				</div>
+				<div class="result-item">
+					<strong>Result 3:</strong> All systems are functioning normally.
+				</div>
+			</div>
+		</div>
+	</section>
+
+    <script src="page3.js"></script>
+</body>
+</html>
